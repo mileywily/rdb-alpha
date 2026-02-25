@@ -173,3 +173,166 @@ cd ../../..
 ls --color=auto
 cd images
 ls --color=auto
+mv header.png website
+mv header.png ../website
+cd ../..
+ls --color=auto
+cd website
+ls --color=auto
+cd images
+ls --color=auto
+cd website
+cd ..
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+find
+find website
+find /website
+cd ..
+cd ..
+cd
+cd ..
+cd campers
+cd camper
+cd project
+ls --color=auto
+pwd
+find
+cd projects
+cd project
+cd website
+clear
+pwd
+cd project
+ls --color=auto
+ls --color=auto
+cd freecodeCamp
+pwd
+ls --color=auto
+cd client
+cd project
+cd projects
+cd freecodecamp
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+ls --color=auto -all
+cd website
+cd freeCodeCamp
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+cd workspaces
+ls --color=auto
+cd ..
+cd home
+ls --color=auto
+cd usr
+cd ..
+ls --color=auto
+cd vscode
+ls --color=auto
+cd ..
+ls --color=auto
+cd worspace
+cd workspace
+ls --color=auto
+cd project
+ls --color=auto
+cd website
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+ls --color=auto
+cd client
+cls
+ls --color=auto
+cd src
+ls --color=auto
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+client
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+cd ..
+cd..
+cd ..
+find
+touch header.png
+find
+mv header.png client/images
+ls --color=auto
+cd client
+ls --color=auto
+cd images
+cd src
+ls --color=auto
+cd assets
+ls --color=auto
+cd ..
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+cd ..
+cd ..
+ls --color=auto
+cd images
+ls --color=auto
+touch header.png
+ls --color=auto
+rm website
+ls --color=auto
+cd ..
+ls --color=auto
+cd client
+ls --color=auto
+cd images
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+cd ..
+cd ..
+pwd
+cd ..
+ls --color=auto
+cd images
+ls --color=auto
+mv header.png client/assets/images
+ls --color=auto
+mv header.png ../client/assets/images
+cd ..
+ls --color=auto
+cd client
+ls --color=auto
+cd images
+rm images
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+pwd
+mv header.png ..
+ls --color=auto
+cd ..
+ls --color=auto
+mv header.png ..
+ls --color=auto
+cd ..
+ls --color=auto
+mv header.png ..
