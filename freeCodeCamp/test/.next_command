@@ -474,3 +474,4 @@ find toms-wevsite
 find toms-website
 find website-boilerplate
 clear
+echo goodbye terminal
