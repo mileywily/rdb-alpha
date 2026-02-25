@@ -406,3 +406,7 @@ ls --color=auto
 cd ..
 mv ./images/footer.jpeg client/assets/images
 find
+cd images
+cd..
+cd ..
+rmdir images
