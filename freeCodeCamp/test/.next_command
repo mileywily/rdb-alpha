@@ -410,3 +410,6 @@ cd images
 cd..
 cd ..
 rmdir images
+cd images
+ls --color=auto
+rm background.jpg
