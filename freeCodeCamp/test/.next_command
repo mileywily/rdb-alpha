@@ -429,3 +429,4 @@ find
 ls --color=auto icons
 ls --color=auto client/assets/icons
 mv CodeRoad.svg client/assets/icons
+mv freeCodeCamp.svg client/assets/icons
