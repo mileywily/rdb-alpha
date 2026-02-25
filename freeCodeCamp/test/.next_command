@@ -147,3 +147,7 @@ mv lato.ttf fonts
 mv melo.otf fonts
 mv menlo.otf fonts
 find
+cd fonts
+ls --color=auto
+cd ..
+mkdir client
