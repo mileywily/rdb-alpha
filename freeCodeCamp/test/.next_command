@@ -39,3 +39,14 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello terminal
 pwd
 ls --color=auto
+cd
+cd freeCodeCamp
+ls --color=auto
+cd project
+ls --color=auto
+pwd
+cd /home/camper/freeCodeCamp
+cd /home/camper/project
+cd /workspace/project
+ls --color=auto
+cd freeCodeCamp
