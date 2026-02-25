@@ -469,3 +469,6 @@ help
 cp --help
 cp -r website-boilerplate toms-website
 ls --color=auto
+find -name toms-website
+find toms-wevsite
+find toms-website
