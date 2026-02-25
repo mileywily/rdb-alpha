@@ -343,3 +343,53 @@ cd images
 ls --color=auto
 cd ..
 ls --color=auto
+find
+mv header.png ./client/assets/images
+mv header.png client/assets/images
+ls --color=auto
+cd client
+ls --color=auto
+cd assets
+ls --color=auto
+cd images
+ls --color=auto
+mv header.png website
+ls --color=auto
+cd website
+rm website
+cd
+cd ..
+ls --color=auto
+cd ..
+ls --color=auto
+__vsc_prompt_cmd_original
+cd vscode
+ls --color=auto
+__vsc_prompt_cmd_original
+cd ..
+cd worspace
+ls --color=auto
+cd workspace
+ls --color=auto
+cd project
+ls --color=auto
+cd website
+ls --color=auto
+touch header.png
+ls --color=auto
+find
+mv header.png ./client/assets/images/
+ls --color=auto
+cd client/assets
+ls --color=auto
+cd images
+ls --color=auto
+mv header.png ./website
+ls --color=auto
+cd ..
+cd ..
+cd ..
+touch header.png
+ls --color=auto
+find . -name images
+find -name images
