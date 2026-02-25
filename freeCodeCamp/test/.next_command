@@ -151,3 +151,4 @@ cd fonts
 ls --color=auto
 cd ..
 mkdir client
+mkdir client/src
