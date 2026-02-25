@@ -441,3 +441,4 @@ touch client/assets/fonts/lato-light.ttf
 client/assets/find
 find
 rm --help
+rm -r fonts
