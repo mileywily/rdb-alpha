@@ -376,3 +376,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 sudo service postgresql start
 psql --username=freecodecamp --dbname=postgres
 ./bike-shop.sh
+./bike-shop.sh
