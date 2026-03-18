@@ -273,3 +273,11 @@ sudo service postgresql start
 psql --username=freecodecamp --dbname=postgres
 [[ a =~ [0-9] ]]
 [[ a1 =~ [0-9] ]]
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+[[ a1 =~ ^[0-9] ]]
+[ a1 =~ ^[0-9]$ ]]
+[[ a1 =~ ^[0-9]$ ]]
