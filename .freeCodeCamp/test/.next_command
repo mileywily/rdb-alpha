@@ -271,3 +271,4 @@ echo terminal
 psql --username=freecodecamp --dbname=postgres
 sudo service postgresql start
 psql --username=freecodecamp --dbname=postgres
+[[ a =~ [0-9] ]]
